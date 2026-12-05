@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AutoCAD Part Drawings | Aleksander Basurto</title>
+  <meta name="description" content="Dimensioned 2D AutoCAD part drawings by Aleksander Basurto: orthographic views, dimensioning, and isometric detailing.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  <style>
+    .crumb { max-width: 1120px; margin: 0 auto; padding: 28px clamp(18px, 4vw, 48px) 0; font-family: var(--mono); font-size: 13px; }
+    .crumb a { color: var(--ink-soft); text-decoration: none; }
+    .crumb a:hover { color: var(--accent-ink); }
+    .project-hero { max-width: 1120px; margin: 0 auto; padding: 40px clamp(18px, 4vw, 48px) 24px; }
+    .project-hero h1 { font-family: var(--head); font-weight: 700; font-size: clamp(38px, 5.5vw, 60px); line-height: 1.05; letter-spacing: -.02em; margin: 0 0 16px; }
+    .project-hero .lead { font-size: 19px; color: var(--ink-soft); max-width: 60ch; margin: 0; }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
+    .tags span { font-family: var(--mono); font-size: 12px; padding: 5px 10px; border: 1.5px solid var(--ink); border-radius: 3px; background: var(--card); }
+    .figure { margin: 0; background: var(--card); border: 2px solid var(--ink); border-radius: var(--radius); padding: 14px; box-shadow: 8px 8px 0 var(--ink); }
+    .figure img { width: 100%; height: auto; border-radius: 3px; }
+    .figure.small img { max-width: 560px; margin: 0 auto; }
+    .figure figcaption { font-family: var(--mono); font-size: 12px; color: var(--ink-soft); margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--line); }
+    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }
+    .prose h2 { font-family: var(--head); font-size: 28px; margin: 0 0 14px; }
+    .prose p, .prose li { color: var(--ink-soft); font-size: 17px; }
+    .prose p { margin: 0 0 14px; }
+    .prose ul { padding-left: 20px; }
+    .prose li { margin-bottom: 8px; }
+    .callout { background: var(--ink); color: var(--paper); padding: 26px; border-radius: var(--radius); }
+    .callout h3 { font-family: var(--head); color: #fff; margin: 0 0 12px; font-size: 20px; }
+    .callout dl { margin: 0; }
+    .callout dl div { padding: 10px 0; border-top: 1px dashed rgba(255,255,255,.2); }
+    .callout dl div:first-child { border-top: none; padding-top: 0; }
+    .callout dt { font-family: var(--mono); font-size: 11px; text-transform: uppercase; letter-spacing: .05em; color: #9fb0c4; }
+    .callout dd { margin: 2px 0 0; color: #fff; }
+    .drawing-block { margin-bottom: 72px; }
+    .drawing-block:last-child { margin-bottom: 0; }
+    @media (max-width: 900px) { .two-col { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="brand" href="../../index.html">
+      <span class="brand-mark">[ ME ]</span>
+      <span class="brand-name">Aleksander Basurto</span>
+    </a>
+    <nav aria-label="Primary">
+      <a href="../../index.html#projects">Projects</a>
+      <a href="../../index.html#skills">Skills</a>
+      <a href="../../index.html#about">About</a>
+      <a href="../../index.html#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <div class="crumb"><a href="../../index.html#projects">← All projects</a></div>
+
+    <section class="project-hero">
+      <p class="eyebrow">AutoCAD · 2D Technical Drawing</p>
+      <h1>AutoCAD Part Drawings</h1>
+      <p class="lead">
+        Dimensioned 2D drawings of machined parts, made in AutoCAD. Each drawing shows the views, dimensions,
+        and detail needed to describe the part clearly.
+      </p>
+      <div class="tags" aria-label="Tools and skills">
+        <span>AutoCAD</span>
+        <span>Orthographic Views</span>
+        <span>Dimensioning</span>
+        <span>Isometric Detailing</span>
+        <span>Drawing Standards</span>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 24px;">
+
+      <div class="drawing-block">
+        <header class="section-head">
+          <p class="eyebrow">Drawing 01</p>
+          <h2>Wedge clip</h2>
+          <p>Three orthographic views, a dimensioned isometric with a hatched section, and a full title block.</p>
+        </header>
+        <figure class="figure">
+          <img src="images/drawing.png" alt="AutoCAD drawing of a wedge clip with front, top, and side orthographic views, a dimensioned isometric view with hatched section, and a title block." width="2000" height="1294" loading="lazy">
+          <figcaption>Wedge clip, Final Exam 5. Drawn in AutoCAD at 1:1 scale, dimensions in mm.</figcaption>
+        </figure>
+        <div style="margin-top: 20px;">
+          <a class="btn btn-primary" href="wedge-clip-drawing.pdf">Download drawing (PDF)</a>
+        </div>
+      </div>
+
+      <div class="drawing-block">
+        <header class="section-head">
+          <p class="eyebrow">Drawing 02</p>
+          <h2>Slotted disk</h2>
+          <p>A five-slot disk with a front view and a side view, dimensioned with radii, diameters, and angular spacing.</p>
+        </header>
+        <figure class="figure small">
+          <img src="images/slotted-disk.png" alt="AutoCAD drawing of a slotted disk with five radial slots at 72 degrees, a central hole, R30 and R58 arcs, and a side view showing thickness." width="527" height="390" loading="lazy">
+          <figcaption>Slotted disk, front and side views. Dimensions include R30, R58, Ø56, Ø24, and Ø12.</figcaption>
+        </figure>
+      </div>
+
+    </section>
+
+    <section class="section" style="padding-top: 24px;">
+      <div class="two-col">
+        <div class="prose">
+          <p class="eyebrow">What the drawings show</p>
+          <h2>AutoCAD skills</h2>
+          <ul>
+            <li><strong>Orthographic projection:</strong> aligned views of one part, built to match each other.</li>
+            <li><strong>Dimensioning:</strong> linear, angular, radius, and diameter dimensions placed for readability.</li>
+            <li><strong>Isometric detailing:</strong> a dimensioned pictorial view with a hatched section.</li>
+            <li><strong>Drawing standards:</strong> title blocks, general tolerances, and finish and break-edge notes.</li>
+          </ul>
+        </div>
+        <aside class="callout">
+          <h3>Project details</h3>
+          <dl>
+            <div><dt>Tool</dt><dd>AutoCAD</dd></div>
+            <div><dt>Drawing type</dt><dd>2D technical drawings</dd></div>
+            <div><dt>Standards</dt><dd>ASME Y14.5 general tolerances</dd></div>
+            <div><dt>Course</dt><dd>EGME 102 · California State University, Fullerton</dd></div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <span>© 2026 Aleksander Basurto</span>
+    <span class="rev">AutoCAD · Part Drawings</span>
+  </footer>
+
+</body>
+</html>
