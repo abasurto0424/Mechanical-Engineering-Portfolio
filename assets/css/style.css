@@ -106,6 +106,8 @@ a:focus-visible, .btn:focus-visible { outline: 3px solid var(--accent); outline-
   color: var(--ink);
 }
 .hero-drawing svg { width: 100%; height: auto; --accent: var(--accent); }
+.hero-drawing img { width: 100%; height: auto; border-radius: 3px; }
+.hero-drawing a { display: block; }
 .hero-drawing .part { color: var(--ink); }
 .hero-drawing .dims line { stroke: var(--accent); }
 .hero-drawing figcaption {
