@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mechanical Engineering Portfolio</title>
+  <meta name="description" content="Mechanical engineering portfolio: CAD design, orbital mechanics, robotics, and mechatronics prototypes.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Back to top">
+      <span class="brand-mark">[ ME ]</span>
+      <span class="brand-name">Aleksander Basurto</span>
+    </a>
+    <nav aria-label="Primary">
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow">B.S. Mechanical Engineering · CSU Fullerton · Class of 2027</p>
+        <h1>Designing parts that<br>actually <span class="hl">work</span>.</h1>
+        <p class="lead">
+          I design in CAD, analyze with MATLAB, and build prototypes in the shop and on the rover.
+          I focus on the loop between a sketch and a physical result: design, build, test, improve.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">See my projects</a>
+          <a class="btn btn-ghost" href="#contact">Get in touch</a>
+        </div>
+      </div>
+
+      <!-- Original dimensioned drawing (generated for this site, not course material) -->
+      <figure class="hero-drawing" aria-label="Technical drawing of a bracket with dimensions">
+        <svg viewBox="0 0 420 340" role="img" aria-hidden="true">
+          <g class="sheet-grid"></g>
+          <g class="part" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round">
+            <path d="M70 250 L70 120 L150 120 L150 80 L270 80 L270 120 L350 120 L350 250 Z"/>
+            <circle cx="210" cy="200" r="28"/>
+            <circle cx="210" cy="200" r="10"/>
+            <path d="M150 120 L150 160 L270 160 L270 120" stroke-dasharray="6 5" stroke-width="1.4"/>
+          </g>
+          <g class="dims" fill="none" stroke="var(--accent)" stroke-width="1.3">
+            <line x1="70" y1="275" x2="350" y2="275"/>
+            <line x1="70" y1="268" x2="70" y2="282"/>
+            <line x1="350" y1="268" x2="350" y2="282"/>
+            <line x1="150" y1="60" x2="270" y2="60"/>
+            <line x1="150" y1="54" x2="150" y2="66"/>
+            <line x1="270" y1="54" x2="270" y2="66"/>
+            <line x1="210" y1="172" x2="210" y2="228" stroke-dasharray="3 3"/>
+          </g>
+          <g class="dim-text" fill="var(--accent)" font-family="IBM Plex Mono, monospace" font-size="12">
+            <text x="200" y="295" text-anchor="middle">280.0</text>
+            <text x="210" y="50" text-anchor="middle">120.0</text>
+            <text x="250" y="196">Ø56</text>
+          </g>
+          <g class="callout" fill="none" stroke="currentColor" stroke-width="1.2">
+            <circle cx="366" cy="38" r="13"/>
+            <text x="366" y="42" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="currentColor" stroke="none">A</text>
+          </g>
+        </svg>
+        <figcaption>Original part sketch, dimensioned in the style of a shop drawing.</figcaption>
+      </figure>
+    </section>
+
+    <!-- STATS STRIP -->
+    <section class="stats" aria-label="Quick facts">
+      <div><span class="stat-value">4</span><span class="stat-label">Featured projects</span></div>
+      <div><span class="stat-value">5</span><span class="stat-label">Design tools</span></div>
+      <div><span class="stat-value">Rover</span><span class="stat-label">Robotic arm &amp; mobility</span></div>
+      <div><span class="stat-value">3D</span><span class="stat-label">Printed prototypes</span></div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <header class="section-head">
+        <p class="eyebrow">Selected work</p>
+        <h2>Projects</h2>
+        <p>Each project is documented like a real engineering file: the problem, my role, the method, and the results.</p>
+      </header>
+
+      <div class="project-grid">
+
+        <article class="project-card">
+          <div class="card-media" aria-hidden="true">
+            <span class="card-tag">MATLAB</span>
+            <span class="card-number">01</span>
+          </div>
+          <div class="card-body">
+            <p class="card-kicker">Orbital Mechanics · Project 1</p>
+            <h3>Orbital analysis in MATLAB</h3>
+            <p>Calculations and simulation for orbital mechanics: governing equations, assumptions, and results.</p>
+            <dl class="meta">
+              <div><dt>Role</dt><dd>Solo</dd></div>
+              <div><dt>Status</dt><dd>Writeup in progress</dd></div>
+            </dl>
+            <a class="card-link" href="Projects/Orbital-Mechanics-Project-1/">Read the project <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="card-media" aria-hidden="true">
+            <span class="card-tag">MATLAB</span>
+            <span class="card-number">02</span>
+          </div>
+          <div class="card-body">
+            <p class="card-kicker">Orbital Mechanics · Project 2</p>
+            <h3>Second orbital mechanics study</h3>
+            <p>A separate aerospace analysis that builds on the methods from the first project.</p>
+            <dl class="meta">
+              <div><dt>Role</dt><dd>Solo</dd></div>
+              <div><dt>Status</dt><dd>Writeup in progress</dd></div>
+            </dl>
+            <a class="card-link" href="Projects/Orbital-Mechanics-Project-2/">Read the project <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="card-media" aria-hidden="true">
+            <span class="card-tag">CATIA V5</span>
+            <span class="card-number">03</span>
+          </div>
+          <div class="card-body">
+            <p class="card-kicker">Mechanical CAD</p>
+            <h3>CATIA robotic arm components</h3>
+            <p>Parametric 3D modeling and drawings for robotic arm components, built around sketch-based features.</p>
+            <dl class="meta">
+              <div><dt>Role</dt><dd>Modeling &amp; drafting</dd></div>
+              <div><dt>Status</dt><dd>Documentation in progress</dd></div>
+            </dl>
+            <a class="card-link" href="Projects/CATIA-Robotic-Arm/">Read the project <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="project-card featured">
+          <div class="card-media" aria-hidden="true">
+            <span class="card-tag">Senior Design · Robotics</span>
+            <span class="card-number">04</span>
+          </div>
+          <div class="card-body">
+            <p class="card-kicker">University Rover Challenge</p>
+            <h3>Titan Rover: robotic arm subsystem</h3>
+            <p>Mechanical design and integration work on my team's rover, with a focus on the robotic arm.</p>
+            <dl class="meta">
+              <div><dt>Role</dt><dd>Robotics subteam · Arm</dd></div>
+              <div><dt>Status</dt><dd>In progress</dd></div>
+            </dl>
+            <a class="card-link" href="Projects/Titan-Rover-Senior-Design/">Read the project <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section section-alt" id="skills">
+      <header class="section-head">
+        <p class="eyebrow">Toolkit</p>
+        <h2>Skills &amp; software</h2>
+      </header>
+
+      <div class="skills">
+        <div class="skill">
+          <div class="skill-head"><span>CATIA V5</span><span class="skill-tag">Parametric CAD</span></div>
+          <div class="skill-bar"><span style="--w:85%"></span></div>
+        </div>
+        <div class="skill">
+          <div class="skill-head"><span>SolidWorks</span><span class="skill-tag">Assemblies &amp; drawings</span></div>
+          <div class="skill-bar"><span style="--w:85%"></span></div>
+        </div>
+        <div class="skill">
+          <div class="skill-head"><span>AutoCAD</span><span class="skill-tag">2D drafting</span></div>
+          <div class="skill-bar"><span style="--w:70%"></span></div>
+        </div>
+        <div class="skill">
+          <div class="skill-head"><span>MATLAB</span><span class="skill-tag">Numerical analysis</span></div>
+          <div class="skill-bar"><span style="--w:75%"></span></div>
+        </div>
+        <div class="skill">
+          <div class="skill-head"><span>Python</span><span class="skill-tag">Scripts &amp; automation</span></div>
+          <div class="skill-bar"><span style="--w:65%"></span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <header class="section-head">
+        <p class="eyebrow">About</p>
+        <h2>Engineering with a builder's mindset</h2>
+      </header>
+      <div class="about">
+        <div class="about-text">
+          <p>
+            Mechanical Engineering student at California State University, Fullerton, graduating May 2027, with professional experience in engineering project coordination, technical drawing review, and infrastructure development. Currently contributing to the design and development of a robotic arm for the Titan Rover senior design project, competing in the Mars Society University Rover Challenge.
+          </p>
+          <p>
+            Experienced with SolidWorks, CATIA V5, AutoCAD, MATLAB, and Python, with academic coursework spanning fluid mechanics, solid mechanics, orbital mechanics, mechanical design, and computer-aided engineering. Interested in applying engineering fundamentals, hands-on problem-solving, and technical skills to develop innovative mechanical systems, robotics, and aerospace technologies.
+          </p>
+        </div>
+        <aside class="about-card">
+          <h3>What I'm looking for</h3>
+          <ul>
+            <li>Mechanical design and development</li>
+            <li>Testing and prototyping roles</li>
+            <li>Aerospace, robotics, or defense work</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section section-alt contact" id="contact">
+      <header class="section-head">
+        <p class="eyebrow">Contact</p>
+        <h2>Let's build something.</h2>
+        <p>Open to internships and entry-level mechanical engineering roles.</p>
+      </header>
+      <div class="contact-grid">
+        <a class="contact-item" href="mailto:abcbasurto10@gmail.com">
+          <span class="contact-label">Email (personal)</span>
+          <span class="contact-value">abcbasurto10@gmail.com</span>
+        </a>
+        <a class="contact-item" href="mailto:abasurto0424@csu.fullerton.edu">
+          <span class="contact-label">Email (school)</span>
+          <span class="contact-value">abasurto0424@csu.fullerton.edu</span>
+        </a>
+        <a class="contact-item" href="https://github.com/abasurto0424">
+          <span class="contact-label">GitHub</span>
+          <span class="contact-value">github.com/abasurto0424</span>
+        </a>
+        <a class="contact-item" href="#">
+          <span class="contact-label">Resume</span>
+          <span class="contact-value">Download PDF ↓</span>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <span>© 2026 Aleksander Basurto</span>
+    <span class="rev">REV A · Mechanical Engineering Portfolio</span>
+  </footer>
+
+</body>
+</html>
