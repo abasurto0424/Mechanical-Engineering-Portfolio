@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rover Claw Prototype | Aleksander Basurto</title>
+  <meta name="description" content="Gear-driven claw prototype for the Titan Rover robotics team at CSU Fullerton, designed around the Mars Society University Rover Challenge manipulation tasks. Work in progress.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  <style>
+    .crumb { max-width: 1120px; margin: 0 auto; padding: 28px clamp(18px, 4vw, 48px) 0; font-family: var(--mono); font-size: 13px; }
+    .crumb a { color: var(--ink-soft); text-decoration: none; }
+    .crumb a:hover { color: var(--accent-ink); }
+    .project-hero { max-width: 1120px; margin: 0 auto; padding: 40px clamp(18px, 4vw, 48px) 24px; }
+    .project-hero h1 { font-family: var(--head); font-weight: 700; font-size: clamp(38px, 5.5vw, 60px); line-height: 1.05; letter-spacing: -.02em; margin: 0 0 16px; }
+    .project-hero .lead { font-size: 19px; color: var(--ink-soft); max-width: 60ch; margin: 0; }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
+    .tags span { font-family: var(--mono); font-size: 12px; padding: 5px 10px; border: 1.5px solid var(--ink); border-radius: 3px; background: var(--card); }
+
+    .figure { margin: 0; background: var(--card); border: 2px solid var(--ink); border-radius: var(--radius); padding: 14px; box-shadow: 8px 8px 0 var(--ink); }
+    .figure img { width: 100%; height: auto; border-radius: 3px; }
+    .figure.small { max-width: 760px; margin-left: auto; margin-right: auto; }
+    .figure figcaption { font-family: var(--mono); font-size: 12px; color: var(--ink-soft); margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--line); }
+
+    .gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; align-items: start; }
+
+    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }
+    .prose h2 { font-family: var(--head); font-size: 28px; margin: 0 0 14px; }
+    .prose p, .prose li { color: var(--ink-soft); font-size: 17px; }
+    .prose p { margin: 0 0 14px; }
+    .prose ul { margin: 0 0 14px; padding-left: 20px; }
+    .prose li { margin-bottom: 6px; }
+
+    .wip { display: inline-block; font-family: var(--mono); font-size: 12px; text-transform: uppercase; letter-spacing: .05em; padding: 5px 10px; border: 1.5px dashed var(--accent); color: var(--accent-ink); border-radius: 3px; margin-bottom: 14px; }
+
+    .callout { background: var(--ink); color: var(--paper); padding: 26px; border-radius: var(--radius); }
+    .callout h3 { font-family: var(--head); color: #fff; margin: 0 0 12px; font-size: 20px; }
+    .callout dl { margin: 0; }
+    .callout dl div { padding: 10px 0; border-top: 1px dashed rgba(255,255,255,.2); }
+    .callout dl div:first-child { border-top: none; padding-top: 0; }
+    .callout dt { font-family: var(--mono); font-size: 11px; text-transform: uppercase; letter-spacing: .05em; color: #9fb0c4; }
+    .callout dd { margin: 2px 0 0; color: #fff; }
+
+    @media (max-width: 900px) { .two-col, .gallery { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="brand" href="../../index.html">
+      <span class="brand-mark">[ ME ]</span>
+      <span class="brand-name">Aleksander Basurto</span>
+    </a>
+    <nav aria-label="Primary">
+      <a href="../../index.html#projects">Projects</a>
+      <a href="../../index.html#skills">Skills</a>
+      <a href="../../index.html#about">About</a>
+      <a href="../../index.html#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <div class="crumb"><a href="../../index.html#projects">← All projects</a></div>
+
+    <section class="project-hero">
+      <p class="eyebrow">Titan Rover Club · Robotics Team · University Rover Challenge</p>
+      <h1>Rover Claw Prototype</h1>
+      <p class="lead">
+        A gear-driven claw for the Titan Rover robotic arm at California State University, Fullerton,
+        designed around the manipulation tasks of the Mars Society's University Rover Challenge (URC).
+      </p>
+      <div class="tags" aria-label="Tools and skills">
+        <span>3D CAD</span>
+        <span>Mechanism Design</span>
+        <span>Gear Train</span>
+        <span>Linkages</span>
+        <span>Robotics</span>
+        <span>Work in Progress</span>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 24px;">
+      <figure class="figure small">
+        <img src="images/isometric.png" alt="Isometric CAD view of the claw prototype: two meshing spur gears on a rounded base plate drive a pair of linkage fingers." width="720" height="506" loading="lazy">
+        <figcaption>Isometric view of the claw prototype. Two meshing spur gears drive the linkage fingers.</figcaption>
+      </figure>
+    </section>
+
+    <section class="section" style="padding-top: 24px;">
+      <div class="two-col">
+        <div class="prose">
+          <span class="wip">Prototype · Work in progress</span>
+          <h2>What the claw has to do</h2>
+          <p>
+            URC asks student teams to build a Mars rover prototype that can work in the field the way a crew
+            would. The arm and claw do most of that work, so the design starts from the competition's manipulation
+            tasks:
+          </p>
+          <ul>
+            <li><strong>Equipment servicing:</strong> operate a mock lander by turning knobs and valves, flipping
+              switches, pressing buttons, typing on a keyboard, and opening a drawer or latch.</li>
+            <li><strong>Delivery:</strong> grasp, carry, and hand off tools and objects of different shapes and
+              sizes across the field.</li>
+            <li><strong>Precise, repeatable grip:</strong> hold small features firmly without crushing them, and
+              stay controllable for an operator working from video.</li>
+            <li><strong>Light and compact:</strong> every gram on the end of the arm counts against the rover's
+              mass limit and the arm's payload.</li>
+          </ul>
+        </div>
+        <aside class="callout">
+          <h3>Project details</h3>
+          <dl>
+            <div><dt>Team</dt><dd>Titan Rover Club · Robotics Team, CSU Fullerton</dd></div>
+            <div><dt>Competition</dt><dd>University Rover Challenge (The Mars Society)</dd></div>
+            <div><dt>Subsystem</dt><dd>Robotic arm end effector (claw)</dd></div>
+            <div><dt>My role</dt><dd>Claw concept and CAD design</dd></div>
+            <div><dt>Status</dt><dd>Prototype · in progress</dd></div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 24px;">
+      <div class="two-col">
+        <div class="prose">
+          <p class="eyebrow">The design</p>
+          <h2>How it works</h2>
+          <p>
+            Two spur gears of equal size mesh on a rounded base plate. When one gear is driven, the other turns
+            the opposite way, so both fingers open and close together and stay centered on the object.
+          </p>
+          <p>
+            Each gear drives a linkage finger. The links keep the jaw faces close to parallel through their
+            travel, which helps with flat features like switches and keyboard keys as well as rounded tool handles.
+            The back of the base plate has a bolt pattern for mounting to the wrist of the arm.
+          </p>
+        </div>
+        <div class="prose">
+          <p class="eyebrow">Next steps</p>
+          <h2>Still to integrate</h2>
+          <p>This is a first prototype. The next design iterations will add:</p>
+          <ul>
+            <li>Motor selection and placement to drive the gear train</li>
+            <li>Pins, shafts, and fasteners at the gear and linkage joints</li>
+            <li>Mounting hardware for the wrist of the arm</li>
+            <li>Grip pads and other finishing details, followed by fit and grip testing</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 24px;">
+      <header class="section-head">
+        <p class="eyebrow">Gallery</p>
+        <h2>More views</h2>
+      </header>
+      <div class="gallery">
+        <figure class="figure">
+          <img src="images/gear-train.png" alt="Front view of the claw showing the two meshing spur gears and both linkage fingers opened wide." width="909" height="671" loading="lazy">
+          <figcaption>Gear side: the meshing spur gears and linkage fingers.</figcaption>
+        </figure>
+        <figure class="figure">
+          <img src="images/back-plate.png" alt="Rear view of the claw showing the rounded back plate with a four-hole mounting pattern." width="516" height="499" loading="lazy">
+          <figcaption>Back side: the base plate and its mounting holes.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <span>© 2026 Aleksander Basurto</span>
+    <span class="rev">Titan Rover · Claw Prototype</span>
+  </footer>
+
+</body>
+</html>
