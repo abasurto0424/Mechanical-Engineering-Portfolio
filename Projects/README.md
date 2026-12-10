@@ -7,6 +7,6 @@ This section highlights selected projects involving aerospace engineering, orbit
 - **Orbital Mechanics — Project 1:** MATLAB-based aerospace engineering analysis.
 - **Orbital Mechanics — Project 2:** A separate orbital mechanics project.
 - **CATIA Robotic Arm:** Mechanical CAD design and robotic component development.
-- **Titan Rover Senior Design:** Rover development and robotic arm subsystem work.
+- **Titan Rover Claw Prototype:** Gear-driven claw for the Titan Rover robotic arm (work in progress).
 
 Project descriptions are starter placeholders and should be updated to match the actual work completed before sharing the portfolio publicly.
