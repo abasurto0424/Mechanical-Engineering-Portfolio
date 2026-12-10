@@ -20,7 +20,7 @@
     .tags span { font-family: var(--mono); font-size: 12px; padding: 5px 10px; border: 1.5px solid var(--ink); border-radius: 3px; background: var(--card); }
 
     .figure { margin: 0; background: var(--card); border: 2px solid var(--ink); border-radius: var(--radius); padding: 14px; box-shadow: 8px 8px 0 var(--ink); }
-    .figure img { width: 100%; height: auto; border-radius: 3px; }
+    .figure img, .figure video { display: block; width: 100%; height: auto; border-radius: 3px; }
     .figure.small { max-width: 760px; margin-left: auto; margin-right: auto; }
     .figure figcaption { font-family: var(--mono); font-size: 12px; color: var(--ink-soft); margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--line); }
 
@@ -152,6 +152,20 @@
           </ul>
         </div>
       </div>
+    </section>
+
+    <section class="section" style="padding-top: 24px;">
+      <header class="section-head">
+        <p class="eyebrow">Motion study</p>
+        <h2>Claw in motion</h2>
+        <p>Assembly animation of the gear train closing both fingers together.</p>
+      </header>
+      <figure class="figure small">
+        <video src="media/claw-motion.mp4" poster="images/claw-motion-poster.jpg" width="1920" height="1080" autoplay muted loop playsinline controls preload="metadata" aria-label="Animation of the claw assembly: the meshing gears rotate and both linkage fingers close toward the center.">
+          <a href="media/claw-motion.mp4">Download the claw motion video (MP4)</a>
+        </video>
+        <figcaption>Assembly animation: the meshing gears turn in opposite directions and close both fingers.</figcaption>
+      </figure>
     </section>
 
     <section class="section" style="padding-top: 24px;">
