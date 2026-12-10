@@ -36,12 +36,12 @@ Mechanical CAD design work focused on robotic arm components, 3D modeling, and m
 
 [View Project](Projects/CATIA-Robotic-Arm/)
 
-### 4. Titan Rover — Senior Design
-**Focus:** Robotics and mechanical systems
+### 4. Titan Rover — Claw Prototype
+**Focus:** Robotics and mechanism design
 
-Senior design project involving rover development for the University Rover Challenge. The project section will document the team's work and my specific contributions to the robotic arm subsystem as the project develops.
+Gear-driven claw prototype for the Titan Rover Club robotics team, designed around the University Rover Challenge manipulation tasks. Work in progress.
 
-[View Project](Projects/Titan-Rover-Senior-Design/)
+[View Project](Projects/Titan-Rover-Claw-Prototype/)
 
 ## Software Portfolio
 
