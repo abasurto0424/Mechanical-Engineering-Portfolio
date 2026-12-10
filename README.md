@@ -15,17 +15,17 @@ This repository organizes my technical work by software and highlights selected 
 
 ## Featured Engineering Projects
 
-### 1. Orbital Mechanics — Project 1
+### 1. MRO Trade Study
 **Tools:** MATLAB
 
-Engineering calculations and analysis related to orbital mechanics. Project documentation will describe the problem, methodology, governing equations, implementation, and results.
+MATLAB trade study of three Hohmann transfer plans for the Mars Reconnaissance Orbiter, comparing delta-v, propellant, and transfer time against a 13.2 kg propellant allocation (EGME 437).
 
 [View Project](Projects/Orbital-Mechanics-Project-1/)
 
-### 2. Orbital Mechanics — Project 2
+### 2. Orion Lunar Orbit Maneuver Sequence Visualizer
 **Tools:** MATLAB
 
-A separate orbital mechanics project demonstrating the application of aerospace engineering principles and computational analysis.
+MATLAB visualization of an Orion lunar orbit maneuver sequence: two Hohmann transfers between 3000 km, 100 km, and 1500 km lunar orbits.
 
 [View Project](Projects/Orbital-Mechanics-Project-2/)
 
