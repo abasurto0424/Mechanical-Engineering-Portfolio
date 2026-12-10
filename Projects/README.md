@@ -4,8 +4,8 @@ This section highlights selected projects involving aerospace engineering, orbit
 
 ## Featured projects
 
-- **Orbital Mechanics — Project 1:** MATLAB-based aerospace engineering analysis.
-- **Orbital Mechanics — Project 2:** A separate orbital mechanics project.
+- **MRO Trade Study:** MATLAB trade study of Hohmann transfer plans for the Mars Reconnaissance Orbiter.
+- **Orion Lunar Orbit Maneuver Sequence Visualizer:** MATLAB plot of a lunar orbit maneuver sequence.
 - **CATIA Robotic Arm:** Mechanical CAD design and robotic component development.
 - **Titan Rover Claw Prototype:** Gear-driven claw for the Titan Rover robotic arm (work in progress).
 

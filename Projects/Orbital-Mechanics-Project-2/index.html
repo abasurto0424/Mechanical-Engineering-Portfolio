@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>MRO Fuel Trade Study, Part 2 | Aleksander Basurto</title>
-  <meta name="description" content="MATLAB orbital mechanics study, Part 2: modeling the second orbital transfer between a 100 km and a 1500 km orbit.">
+  <title>Orion Lunar Orbit Maneuver Sequence Visualizer | Aleksander Basurto</title>
+  <meta name="description" content="A MATLAB visualizer that plots an Orion lunar orbit maneuver sequence: two Hohmann transfers between 3000 km, 100 km, and 1500 km lunar orbits, with each burn marked.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
@@ -58,25 +58,25 @@
     <div class="crumb"><a href="../../index.html#projects">← All projects</a></div>
 
     <section class="project-hero">
-      <p class="eyebrow">MATLAB · Orbital Mechanics · Part 2 of 2</p>
-      <h1>MRO Fuel Trade Study</h1>
+      <p class="eyebrow">MATLAB · Orbital Mechanics · Visualization</p>
+      <h1>Orion Lunar Orbit Maneuver Sequence Visualizer</h1>
       <p class="lead">
-        A MATLAB model of orbital transfers for a spacecraft fuel trade study. Part 2 covers the second transfer,
-        from a 100 km orbit up to a 1500 km orbit.
+        A MATLAB tool that plots an Orion spacecraft's maneuver sequence around the Moon: down from a 3000 km orbit
+        to a 100 km orbit, then up to a 1500 km orbit, with each burn marked.
       </p>
       <div class="tags" aria-label="Tools and skills">
         <span>MATLAB</span>
         <span>Orbital Mechanics</span>
         <span>Delta-v</span>
-        <span>Propellant Mass</span>
-        <span>Trade Study</span>
+        <span>Hohmann Transfers</span>
+        <span>Data Visualization</span>
       </div>
     </section>
 
     <section class="section" style="padding-top: 24px;">
       <figure class="figure">
-        <img src="images/transfer-sequence.png" alt="MATLAB plot of the orbital maneuver sequence, showing a 3000 km orbit, a 100 km orbit, and a 1500 km orbit around a central body, with the Transfer 2 path from 100 km to 1500 km highlighted as a green dashed curve." width="2000" height="1040" loading="lazy">
-        <figcaption>MATLAB plot of the maneuver sequence. Transfer 2 (green, dashed) moves from the 100 km orbit to the 1500 km orbit.</figcaption>
+        <img src="images/transfer-sequence.png" alt="MATLAB plot titled Orion Lunar Orbit Maneuver Sequence, showing 3000 km, 100 km, and 1500 km orbits around the Moon, Transfer 1 from 3000 km to 100 km in red, Transfer 2 from 100 km to 1500 km as a green dashed curve, and four burn points." width="2000" height="1040" loading="lazy">
+        <figcaption>MATLAB plot of the maneuver sequence. Transfer 1 (red) drops from 3000 km to 100 km; Transfer 2 (green, dashed) raises to 1500 km. Circles mark burns 1 to 4.</figcaption>
       </figure>
     </section>
 
@@ -86,17 +86,17 @@
           <p class="eyebrow">The work</p>
           <h2>What I built</h2>
           <ul>
-            <li>A MATLAB model of the second orbital transfer, from a 100 km orbit to a 1500 km orbit.</li>
-            <li>Calculations of the delta-v and propellant mass for this transfer, as part of the same trade study as Part 1.</li>
-            <li>A comparison of the transfer results against the mission design constraints to support the fuel trade-off.</li>
+            <li>Plots the Moon and the three circular parking orbits at 3000 km, 100 km, and 1500 km altitude.</li>
+            <li>Draws both Hohmann transfer ellipses: Transfer 1 (3000 km to 100 km) and Transfer 2 (100 km to 1500 km).</li>
+            <li>Marks the four burn points where the spacecraft enters and leaves each transfer.</li>
           </ul>
         </div>
         <aside class="callout">
           <h3>Project details</h3>
           <dl>
             <div><dt>Tool</dt><dd>MATLAB</dd></div>
-            <div><dt>Topic</dt><dd>Orbital transfers, delta-v, propellant mass</dd></div>
-            <div><dt>Part</dt><dd>2 of 2 (see Part 1 for the 3000 km to 100 km transfer)</dd></div>
+            <div><dt>Topic</dt><dd>Lunar orbit transfers and maneuver visualization</dd></div>
+            <div><dt>Spacecraft</dt><dd>Orion, in lunar orbit</dd></div>
           </dl>
         </aside>
       </div>
@@ -106,7 +106,7 @@
 
   <footer class="site-footer">
     <span>© 2026 Aleksander Basurto</span>
-    <span class="rev">MATLAB · MRO Fuel Trade Study, Part 2</span>
+    <span class="rev">MATLAB · Orion Lunar Maneuver Visualizer</span>
   </footer>
 
 </body>
